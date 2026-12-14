@@ -1,1 +1,1 @@
-Hi, I'm Rifat. My work on employer accounts is on [@rifat-infinitibit](https://github.com/rifat-infinitibit) and [@rifat-dhrubo-gigatech](https://github.com/rifat-dhrubo-gigatech). Their activity also appears on this graph as dated, empty commits in a private repo. No code is copied.
+Hi, I'm Rifat. My work on employer accounts is on [@rifat-infinitibit](https://github.com/rifat-infinitibit) and [@rifat-dhrubo-gigatech](https://github.com/rifat-dhrubo-gigatech). Their activity also appears on this graph as dated, empty commits in a private repo. The commits hold no code.
